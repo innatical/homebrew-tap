@@ -1,28 +1,28 @@
 class Cli < Formula
   desc "Command-line for innatical's products"
   homepage "https://github.com/innatical/cli"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/innatical/cli/releases/download/v0.1.1/inn-macos-universal"
-      sha256 "c32a3085ad3bc4ad32c1c22bd98900b1619403b9f4b8817e05f15d1c1a60b342"
+      url "https://github.com/innatical/cli/releases/download/v0.2.0/inn-macos-universal"
+      sha256 "abef8ce8a329aaa71aaf17af05fde2b378d099cf3be2ffb9c3eaafe70f0b7b70"
     end
     on_intel do
-      url "https://github.com/innatical/cli/releases/download/v0.1.1/inn-macos-universal"
-      sha256 "c32a3085ad3bc4ad32c1c22bd98900b1619403b9f4b8817e05f15d1c1a60b342"
+      url "https://github.com/innatical/cli/releases/download/v0.2.0/inn-macos-universal"
+      sha256 "abef8ce8a329aaa71aaf17af05fde2b378d099cf3be2ffb9c3eaafe70f0b7b70"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/innatical/cli/releases/download/v0.1.1/inn-linux-aarch64"
-      sha256 "4206decb5bf6b27f74f4b9204d201a16e94572a7ae2e409a8d81f7e4c8341ef4"
+      url "https://github.com/innatical/cli/releases/download/v0.2.0/inn-linux-aarch64"
+      sha256 "84edcea0c49444a3d65cf509b730e09aa5e29ed0e5b333d3e2851935da4c173a"
     end
     on_intel do
-      url "https://github.com/innatical/cli/releases/download/v0.1.1/inn-linux-x86_64"
-      sha256 "88fa1beade4cdc84cc9d4a0e73090a33d5f39752481230be3335b0ee37e42dec"
+      url "https://github.com/innatical/cli/releases/download/v0.2.0/inn-linux-x86_64"
+      sha256 "bded3906c9dede3d5d4dec226a0451dbda1d2eb7d147d4449bf72f6a65967d9c"
     end
   end
 
